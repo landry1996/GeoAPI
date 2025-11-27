@@ -1,0 +1,6 @@
+iso2,name,lengthKm,wktLineString
+FR,Seine,777,"LINESTRING(2.17 48.85, 1.09 49.44)"
+CM,Wouri,160,"LINESTRING(9.72 4.05, 9.34 4.22)"
+US,Colorado,2333,"LINESTRING(-114.48 32.72, -114.62 34.86)"
+CA,Saint Lawrence,1197,"LINESTRING(-73.55 45.5, -70.0 47.0)"
+MU,Grand River South East,34,"LINESTRING(57.75 -20.29, 57.75 -20.38)"

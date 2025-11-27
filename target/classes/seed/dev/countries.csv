@@ -1,0 +1,6 @@
+iso2,iso3,name,officialName,capital,population,areaSqKm,currencyCode,currencyName,currencySymbol,callingCode,regionGlobal,subRegionGlobal,flagSvgUrl
+MU,MUS,Mauritius,Republic of Mauritius,Port Louis,1260000,2040,MUR,Mauritian Rupee,₨,+230,Africa,Eastern Africa,https://flagcdn.com/mu.svg
+FR,FRA,France,French Republic,Paris,68000000,551695,EUR,Euro,€,+33,Europe,Western Europe,https://flagcdn.com/fr.svg
+CM,CMR,Cameroon,Republic of Cameroon,Yaoundé,27800000,475442,XAF,Central African CFA franc,FCFA,+237,Africa,Middle Africa,https://flagcdn.com/cm.svg
+CA,CAN,Canada,Canada,Ottawa,40000000,9984670,CAD,Canadian Dollar,$,+1,Americas,Northern America,https://flagcdn.com/ca.svg
+US,USA,United States,United States of America,Washington D.C.,333000000,9833517,USD,United States Dollar,$,+1,Americas,Northern America,https://flagcdn.com/us.svg
